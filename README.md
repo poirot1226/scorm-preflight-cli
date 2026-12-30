@@ -21,21 +21,13 @@ Most LMS upload rejections come from subtle packaging bugs rather than course co
 Requires Node.js 18+ (zero external npm dependencies):
 
 ```bash
-git clone https://github.com/poirot1226/scorm-preflight-cli.git
-cd scorm-preflight-cli
-node bin/scorm-preflight.mjs ./my-compliance-course.zip
+npx scorm-preflight-cli ./my-compliance-course.zip
 ```
 
 Or run JSON output inside CI/CD pipelines (exits with code `1` on critical failure):
 
 ```bash
-node bin/scorm-preflight.mjs ./my-compliance-course.zip --json
-```
-
-Run the self-contained test suite:
-
-```bash
-npm test
+scorm-preflight ./my-compliance-course.zip --json
 ```
 
 ## Checks Included
@@ -48,7 +40,7 @@ npm test
 6. **Organizations & Launchable Item Tree**
 7. **Launchable SCO Resource Attribute** (`adlcp:scormtype` vs `adlcp:scormType`)
 8. **All Manifest Referenced Files Exist**
-9. **LMS Runtime API Bridge & 4KB `suspend_data` / `deliveryControls` Guards**
+9. **LMS Runtime API Bridge & 4KB `suspend_data` / `deliveryControls` Guards** (automatically marks runtime checks `[N/A]` for valid static Content Packaging ZIPs that do not invoke LMS scoring APIs, while failing broken or mismatched interactive runtime scripts)
 
 ## License
 

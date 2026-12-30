@@ -1,14 +1,15 @@
 {
   "name": "scorm-preflight-cli",
-  "version": "0.1.0",
-  "description": "Zero-dependency Node.js CLI to pre-flight validate SCORM 1.2 and SCORM 2004 ZIP packages before uploading to Moodle, TalentLMS, Workday, or SCORM Cloud.",
+  "version": "0.1.1",
+  "description": "Zero-dependency CLI to validate SCORM 1.2 and SCORM 2004 ZIP packages before uploading to Moodle, TalentLMS, Workday, or SCORM Cloud.",
   "type": "module",
   "bin": {
-    "scorm-preflight": "./bin/scorm-preflight.mjs"
+    "scorm-preflight": "bin/scorm-preflight.mjs"
   },
-  "scripts": {
-    "test": "node test.mjs"
-  },
+  "files": [
+    "bin/scorm-preflight.mjs",
+    "README.md"
+  ],
   "engines": {
     "node": ">=18.0.0"
   },
@@ -22,10 +23,14 @@
     "elearning",
     "compliance-training"
   ],
+  "homepage": "https://scormship.com/scorm-checker",
   "repository": {
     "type": "git",
-    "url": "https://github.com/poirot1226/scorm-preflight-cli.git"
+    "url": "git+https://github.com/poirot1226/scorm-preflight-cli.git"
   },
-  "homepage": "https://scormship.com/scorm-checker",
+  "bugs": {
+    "url": "https://github.com/poirot1226/scorm-preflight-cli/issues"
+  },
+  "author": "ScormShip <contact@scormship.com>",
   "license": "MIT"
 }
