@@ -2,7 +2,9 @@
 
 Zero-dependency CLI to validate **SCORM 1.2** and **SCORM 2004** `.zip` packages before uploading to Moodle, TalentLMS, Cornerstone, Workday Learning, or SCORM Cloud.
 
-Need an interactive browser-based CMI runtime sandbox or a shareable audit report URL for your team? Use the free online validator at [https://scormship.com/scorm-checker](https://scormship.com/scorm-checker) (no signup required).
+Need an interactive browser-based CMI runtime sandbox or a shareable no-login audit report URL to forward to your LMS administrator? Use the free online validator at [https://scormship.com/scorm-checker](https://scormship.com/scorm-checker) (same 9-check ruleset, no signup required).
+
+Looking to turn compliance SOPs, PDFs, or PowerPoint decks into SCORM 1.2 / 2004 packages? [ScormShip](https://scormship.com/compatibility) exports both **Offline Self-Contained ZIPs** (zero outbound learner telemetry) and **10.6 KB Dynamic SCORM Live Sync shells** from the same workspace.
 
 ## Why Pre-Flight Validate SCORM Packages?
 
